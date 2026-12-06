@@ -1,6 +1,6 @@
 {
-  "name": "@wterm/core",
-  "version": "0.6.1",
+  "name": "@elidickinson/wterm-core",
+  "version": "0.6.1-afield.1",
   "description": "Headless terminal emulator core for the web — WASM bridge and WebSocket transport",
   "type": "module",
   "main": "dist/index.js",
@@ -46,7 +46,7 @@
   "homepage": "https://wterm.dev",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vercel-labs/wterm",
+    "url": "https://github.com/elidickinson/wterm",
     "directory": "packages/@wterm/core"
   }
 }
